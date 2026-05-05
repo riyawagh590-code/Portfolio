@@ -1,0 +1,410 @@
+
+
+body {
+    
+    margin: 0;
+    padding: 0;
+    /* This points to your image inside the folder */
+    background-image: url('all imamges/background.jpg.png'); 
+    
+    /* These lines make the image look professional */
+    background-size: cover;       /* Makes image fill the whole screen */
+    background-position: center;  /* Centers the image */
+    background-attachment: fixed; /* Keeps the image still while you scroll */
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    display: flex;   
+    flex-direction: column;
+    align-items: center;
+    color: white; /* Ensures your text stays visible on a dark image */
+}
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* Stacks photo, h1, and p on top of each other */
+    align-items: center;    /* THE KEY: Pulls everything to the exact center line */
+    justify-content: center;
+    padding-top: 60px;      /* Space from the top of the screen */
+    padding-bottom: 20px;
+    text-align: center;   
+    font-weight: 700;  /* Ensures text inside aligns to the center */
+}
+header p {
+    color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 2.3;    /* Adds space between lines for a clean look */
+    font-weight: 400;    /* Ensures text is normal, not bold */
+    text-align: center;  /* Centers the words inside the block */
+
+    /* THE KEY FIX: */
+    max-width: 650px; 
+    width: 90%;   /* Limits how wide the text can go */
+    margin: 20px auto;   /* 'auto' pushes it to the center of the screen */
+    padding: 0 20px; 
+    font-size: 700px;    /* Adds a small buffer for mobile screens */
+}
+
+h1 {
+    color: bisque; /* Change this to any color you like (e.g., gold, white, skyblue) */
+    font-size: 60px; /* Increase this number to make your name bigger */
+    font-weight: bold;
+    margin-top: 20px;
+}
+h2{
+    color: white;
+}
+h3{
+    color: black;
+}
+.h1.page title{font-size: 40px;}
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fd92ff;
+    font-weight: bold;
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    background:#d0a9d2;
+    padding: 30px;
+    margin: 20px;
+    border-color: rgb(13, 7, 108);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px black;
+}
+/* Item Cards (Certificates/Projects) */
+.main-container { display: flex; flex-direction: column; align-items: center;
+background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}  
+.item-card {
+    
+    
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.image-wrapper { width: 100%; height: 250px; background: #000; }
+.image-wrapper img { width: 100%; height: 100%; object-fit: contain; }
+.item-info { padding: 20px; }
+.item-info h3 { color: #3498db; font-size: 25px;}
+.item-info p {font-size: 21px;}
+
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #3498db;
+    a
+}
+.my-box {
+  width: 650px;               /* Sets the width of the box */
+  height: 100px;
+  li              /* Sets the height */
+  border:rgba(255, 255, 255, 0.2);    /* Adds a visible border */
+  background-color: rgba(255, 255, 255, 0.1); /* Fills the box with color */
+  padding: 30px;              /* Space between text and the border */
+  margin: 10px; 
+  backdrop-filter: blur(10px)
+  color: #000;;
+  line-height: 2.3;  
+  font: 20px sans-serif; 
+  font-weight=700px ;  
+         /* Space outside the box */
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.card {
+    border: 1px solid #ddd;
+    
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+/* Glassmorphism Back Button */
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: rgba(255, 255, 255, 0.05); /* Very subtle glass */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px; /* Rounded pill shape */
+    color:red;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.back-btn:hover {
+    background: skyblue; /* Light blue glow on hover */
+    color: #fff;
+    transform: translateX(-5px); /* Moves slightly left to indicate "back" */
+    box-shadow: black);
+}
+/* Add this starting at Line 87 */
+.nav-card {
+    background:skyblue; 
+    border: 1px solid #ddd; 
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.nav-card:hover {
+    background: #f0f0f0;
+    transform: translateY(-3px);
+    border-color: #3498db;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+/* The Grid Layout */
+.cert-grid {
+    display: grid;
+    /* This creates 3 equal columns on desktop */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 25px; /* Space between the certificates */
+    margin-top: 30px;
+}
+
+/* Individual Certificate Card */
+.cert-card {
+    background: rgba(255, 255, 255, 0.05); /* Soft background */
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: scale(1.03); /* Slight zoom when hovering */
+    border-color: #3498db;
+}
+
+/* Make all certificate images the same size */
+.cert-card img {
+    width: 100%;
+    height: 180px; /* Forces equal height */
+    object-fit: contain; /* Keeps the certificate from looking squished */
+    background: #fff; /* White background behind the cert image */
+    border-radius: 5px;
+}
+
+.cert-card p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+/* --- Skills Page Specific Styles --- */
+
+/* Removes the default container box for a cleaner look on this page */
+.skills-page-style {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Centers the title and adjusts size specifically for this page */
+.skills-page-style .page-title {
+    font-size: 3rem;
+    color: #f1c40f; /* Gold accent */
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* The Individual Skill Block */
+.skill-item {
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers photo and text horizontally */
+}
+
+/* Skill Photo/Icon Holder */
+.skill-img-holder {
+    width: 400px; /* Adjust size for icons */
+    height: 400px;
+    margin-bottom: 20px;
+    background: transparent !important;
+}
+
+.skill-img-holder img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain; /* Keeps icons from stretching */
+    filter: drop-shadow(0 0 10px rgba(52, 152, 219, 0.5)); /* Adds a techy glow */
+}
+
+/* Skill Text Styling */
+.skill-text h3 {
+    color: #3498db; /* Skill title color */
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.skill-text p {
+    color: #ffffff;
+    font-weight: 400; /* Normal weight, not bold */
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto; /* Centers the paragraph text */
+}
+
+/* Hover effect for the whole skill block */
+.skill-item:hover .skill-img-holder {
+    transform: scale(1.1) rotate(5deg);
+   
+ transition: 0.3s ease;
+}
+
+/*  acheivement page Removes the default container box for a cleaner look on this page */
+.achievement-page-style {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Centers the title and adjusts size specifically for this page */
+.achievement-page-style .page-title {
+    font-size: 3rem;
+    color: #f1c40f; /* Gold accent */
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* The Individual Skill Block */
+.ach-item {
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers photo and text horizontally */
+}
+
+/* Skill Photo/Icon Holder */
+.ach-img-holder {
+    width: 400px; /* Adjust size for icons */
+    height: 400px;
+    margin-bottom: 20px;
+    background: transparent !important;
+}
+
+
+.ach-img-holder img {
+    width: 400px;
+     /* Limits width */
+    height: 400px;     /* Maintains natural proportions */
+    object-fit: contain;
+    filter: drop-shadow(0 0 10px rgba(52, 152, 219, 0.5));
+}
+
+/* Skill Text Styling */
+.ach-text h3 {
+    color: #3498db; /* Skill title color */
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    
+}
+
+
+
+/* Hover effect for the whole skill block */
+.ach-item:hover .ach-img-holder {
+    transform: scale(1.1) rotate(5deg);
+   
+ transition: 0.3s ease;
+}
+/* --- project  Page Specific Styles --- */
+
+/* Removes the default container box for a cleaner look on this page */
+.project-page-style {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Centers the title and adjusts size specifically for this page */
+.project-page-style .page-title {
+    font-size: 3rem;
+    color: #f1c40f; /* Gold accent */
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+/* The Individual Skill Block */
+.pro-item {
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers photo and text horizontally */
+}
+
+/* Skill Photo/Icon Holder */
+.pro-img-holder {
+    width: 400px; /* Adjust size for icons */
+    height: 400px;
+    margin-bottom: 20px;
+    background: transparent !important;
+}
+
+.pro-img-holder img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain; /* Keeps icons from stretching */
+    filter: drop-shadow(0 0 10px rgba(52, 152, 219, 0.5)); /* Adds a techy glow */
+}
+
+/* Skill Text Styling */
+.pro-text h3 {
+    color: #3498db; /* Skill title color */
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.pro-text p {
+    color: #ffffff;
+    font-weight: 400; /* Normal weight, not bold */
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin:0 auto; /* Centers the paragraph text */
+}
+
+/* Hover effect for the whole skill block */
+.pro-item:hover .skill-img-holder {
+    transform: scale(1.1) rotate(5deg);
+   
+ transition: 0.3s ease;
+}
+
+
